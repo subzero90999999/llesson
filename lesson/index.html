@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   
+<h2>Список пользователей</h2>
+
+<form id="userForm">
+  <input type="text" id="name" placeholder="Имя" required>
+  <input type="email" id="email" placeholder="Email" required>
+  <input type="tel" id="phone" placeholder="Телефон" required>
+  <button type="submit">Добавить</button>
+</form>
+
+<ul id="usersList"></ul>
+
+<form id="artForm">
+  <input type="text" id="artName" placeholder="Название картины" required>
+  <input type="number" id="artYear" placeholder="Год создания" required>
+  <input type="file" id="artFile" accept="image/*" required>
+  <button type="submit">Отправить</button>
+</form>
+<div id="output"></div>
+
+ 
+
+    <script src="./main.js"></script>
+</body>
+</html>
